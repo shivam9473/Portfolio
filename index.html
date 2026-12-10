@@ -122,9 +122,8 @@
               I also build AI features — RAG pipelines, embeddings, and LLM-backed document workflows.
             </p>
             <p>
-              Featured builds: a <strong>fault-tolerant payment ledger</strong> (idempotent transfers + concurrency-safe Postgres)
-              and a <strong>Sauce Demo SDET suite</strong> (Selenium + RestAssured + CI) that I keep for the times
-              I do step into QA.
+              Featured builds: <strong>ShadowFix AI</strong> (a multi-agent QA &amp; crash-repair desk with AST search and human-gated AWS deploys)
+              and a <strong>Sauce Demo SDET suite</strong> (Selenium + RestAssured + CI) for end-to-end QA automation.
             </p>
             <ul class="fact-strip">
               <li><strong>8.15</strong> CGPA</li>
@@ -223,29 +222,29 @@
         </div>
         <div class="window-body">
           <h2>Featured builds</h2>
-          <p class="section-sub">Two projects from my GitHub — concurrency-safe payments, and Sauce Demo automation.</p>
+          <p class="section-sub">Two projects from my GitHub — autonomous multi-agent crash repair, and Sauce Demo QA automation.</p>
           <div class="project-list">
 
             <article class="project-card">
-              <p class="project-tag">01 · Full Stack / Backend</p>
-              <h3>Fault-Tolerant Payment Ledger</h3>
-              <p class="project-tagline">Idempotent transfer API — correctness under retries &amp; concurrency</p>
+              <p class="project-tag">01 · AI Agents / Full Stack</p>
+              <h3>ShadowFix AI</h3>
+              <p class="project-tagline">Multi-agent QA &amp; crash-repair desk with AST indexing and human-gated deploys</p>
               <ul class="project-points">
-                <li>Fault-tolerant money transfer REST API with durable <code>Idempotency-Key</code> storage and SHA-256 request fingerprints.</li>
-                <li>Concurrency safety via <code>SELECT…FOR UPDATE</code> row locking, lexical lock ordering, and atomic debit/credit in one PostgreSQL transaction.</li>
-                <li>React 19 + Vite ledger console (dashboard, transfer, activity, accounts) with paginated activity and problem+json errors.</li>
-                <li>Docker Compose packaging; deployable to Render (API + DB) and Vercel/Netlify (UI).</li>
+                <li>Reproduces registered application crashes, indexes tenant repositories via AST + Qdrant vector search, and locates root causes automatically.</li>
+                <li>Drafts and scores candidate patches with multi-provider LLM routing (Gemini, Claude, OpenAI via LiteLLM) and structured JSON telemetry.</li>
+                <li>Enforces human-in-the-loop safety: stops after patch verification and mints a 15-minute scoped AWS session only on explicit admin approval.</li>
+                <li>Full-stack FastAPI + React/Vite dashboard with Redis worker queues, PostgreSQL persistence, and multi-arch (AMD64/ARM64) Docker CI/CD.</li>
               </ul>
               <div class="project-footer">
                 <div class="pill-row">
-                  <span class="pill pill-sm">Fastify</span>
-                  <span class="pill pill-sm">TypeScript</span>
+                  <span class="pill pill-sm">FastAPI</span>
+                  <span class="pill pill-sm">React</span>
+                  <span class="pill pill-sm">Qdrant</span>
                   <span class="pill pill-sm">PostgreSQL</span>
-                  <span class="pill pill-sm">React 19</span>
                   <span class="pill pill-sm">Docker</span>
                 </div>
                 <div class="project-links">
-                  <a class="btn btn-ghost btn-sm" href="https://github.com/shivam9473/Fault-toleant-payment" target="_blank" rel="noopener">GitHub ↗</a>
+                  <a class="btn btn-ghost btn-sm" href="https://github.com/shivam9473/shadowfix-ai" target="_blank" rel="noopener">GitHub ↗</a>
                 </div>
               </div>
             </article>

@@ -67,13 +67,13 @@
         </div>
         <div class="window-body hero-body">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="dot-live"></span> cse student · qa &amp; automation intern · noida, uttar pradesh</p>
+            <p class="eyebrow"><span class="dot-live"></span> full stack developer · mern · typescript · ai / rag · gurugram, haryana</p>
             <h1>Full stack that ships.<br><span class="highlight">AI that helps.</span></h1>
             <p class="hero-sub">
-              I'm <strong>Shivam Kumar</strong>, a CSE student and <strong>full-stack intern at Toba Tech Solution</strong> —
-              day-to-day I build with <strong>React, Node.js, TypeScript, and Express</strong>, ship REST APIs,
-              auth/RBAC flows, and AI-powered RAG features. QA (manual, API, Playwright) is something I jump into
-              when the product needs it — not my main lane.
+              I'm <strong>Shivam Kumar</strong>, a final-year CSE student and <strong>Full Stack Developer</strong> building
+              web applications with the <strong>MERN stack, TypeScript, and REST APIs</strong> — skilled in
+              <strong>RAG, LangChain, LangGraph</strong>, and LLM-integrated apps, with a QA background that brings
+              a quality-first approach to development.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#projects">See builds</a>
@@ -115,19 +115,21 @@
             </div>
           </div>
           <div>
-            <h2>A CSE student who ships full-stack products</h2>
+            <h2>A CSE student who ships full-stack &amp; AI products</h2>
             <p>
-              Computer Science Engineering student and <strong>full-stack intern</strong> with hands-on work in
-              <strong>React, Node.js, TypeScript, Express, MongoDB/PostgreSQL, REST APIs, auth, and RBAC</strong>.
-              I also build AI features — RAG pipelines, embeddings, and LLM-backed document workflows.
+              Final-year Computer Science Engineering student and <strong>Full Stack Developer</strong> with hands-on
+              experience in <strong>React.js, Node.js, Express.js, TypeScript, MongoDB, PostgreSQL, and REST APIs</strong>.
+              Skilled in <strong>RAG, LangChain, LangGraph, and LLM-integrated applications</strong>, with hands-on use of
+              AI coding tools (Claude Code, Cursor, Codex).
             </p>
             <p>
-              Featured builds: <strong>ShadowFix AI</strong> (a multi-agent QA &amp; crash-repair desk with AST search and human-gated AWS deploys)
-              and a <strong>Sauce Demo SDET suite</strong> (Selenium + RestAssured + CI) for end-to-end QA automation.
+              Featured builds: <strong>ShadowFix AI</strong> (a multi-agent auto-repair platform with LangGraph, Qdrant,
+              E2B sandboxes, and Temporal-gated AWS STS), an <strong>AI-Powered Job Application Assistant</strong>, and
+              <strong>HealthSync</strong> (a full-stack healthcare platform).
             </p>
             <ul class="fact-strip">
               <li><strong>8.15</strong> CGPA</li>
-              <li><strong>QA Automation Intern</strong> @ Toba Tech</li>
+              <li><strong>Full Stack Dev</strong> @ Affworld Tech</li>
               <li><strong>B.Tech CSE</strong> @ GITS Udaipur</li>
               <li><strong>2027</strong> expected graduation</li>
             </ul>
@@ -180,29 +182,34 @@
             <div class="stack-group">
               <h3>Databases &amp; AI</h3>
               <div class="pill-row">
-                <span class="pill">PostgreSQL</span>
                 <span class="pill">MongoDB</span>
+                <span class="pill">PostgreSQL</span>
                 <span class="pill">MySQL</span>
-                <span class="pill pill-accent">Pinecone</span>
-                <span class="pill">RAG / Embeddings</span>
+                <span class="pill">Redis</span>
+                <span class="pill pill-accent">Qdrant</span>
+                <span class="pill">Pinecone</span>
+                <span class="pill pill-accent">LangChain / LangGraph</span>
+                <span class="pill">RAG / MCP</span>
               </div>
             </div>
             <div class="stack-group">
-              <h3>Testing (occasional)</h3>
+              <h3>AI Coding &amp; Testing</h3>
               <div class="pill-row">
-                <span class="pill">Playwright</span>
-                <span class="pill">Selenium</span>
-                <span class="pill">TestNG</span>
-                <span class="pill">RestAssured</span>
+                <span class="pill pill-accent">Claude Code</span>
+                <span class="pill">Cursor</span>
+                <span class="pill">Codex</span>
+                <span class="pill">Firecrawl</span>
+                <span class="pill">Postman</span>
                 <span class="pill">Jira</span>
               </div>
             </div>
             <div class="stack-group">
-              <h3>DevOps &amp; Tools</h3>
+              <h3>DevOps &amp; Cloud</h3>
               <div class="pill-row">
                 <span class="pill">Docker</span>
                 <span class="pill">Render</span>
                 <span class="pill">Vercel</span>
+                <span class="pill">Netlify</span>
                 <span class="pill pill-accent">Git / GitHub</span>
                 <span class="pill">GitHub Actions</span>
               </div>
@@ -222,26 +229,27 @@
         </div>
         <div class="window-body">
           <h2>Featured builds</h2>
-          <p class="section-sub">Two projects from my GitHub — autonomous multi-agent crash repair, and Sauce Demo QA automation.</p>
+          <p class="section-sub">Three projects from my resume — multi-agent crash repair, AI job assistant, and a full-stack healthcare platform.</p>
           <div class="project-list">
 
             <article class="project-card">
               <p class="project-tag">01 · AI Agents / Full Stack</p>
-              <h3>ShadowFix AI</h3>
-              <p class="project-tagline">Multi-agent QA &amp; crash-repair desk with AST indexing and human-gated deploys</p>
+              <h3>ShadowFix AI: Multi-Agent Auto-Repair Platform</h3>
+              <p class="project-tagline">Multi-agent system that reproduces crashes, traces root causes, and drafts verified patches</p>
               <ul class="project-points">
-                <li>Reproduces registered application crashes, indexes tenant repositories via AST + Qdrant vector search, and locates root causes automatically.</li>
-                <li>Drafts and scores candidate patches with multi-provider LLM routing (Gemini, Claude, OpenAI via LiteLLM) and structured JSON telemetry.</li>
-                <li>Enforces human-in-the-loop safety: stops after patch verification and mints a 15-minute scoped AWS session only on explicit admin approval.</li>
-                <li>Full-stack FastAPI + React/Vite dashboard with Redis worker queues, PostgreSQL persistence, and multi-arch (AMD64/ARM64) Docker CI/CD.</li>
+                <li>Built a multi-agent system (<strong>LangGraph, Gemini 2.5 Pro</strong>) that reproduces a crash, traces its root cause, and drafts a patch, with a Reviewer agent that secret-scans diffs and raises PRs only for patches scoring 85+.</li>
+                <li>Implemented tenant-scoped, AST-based semantic code search on <strong>Qdrant</strong> to locate faulty code with tenant isolation, and stored past patching failures in <strong>Mem0</strong> for recall.</li>
+                <li>Ran untrusted code only in <strong>E2B sandboxes</strong> with Pydantic validators blocking destructive commands, and gated AWS access behind <strong>Temporal</strong> admin approval (15-minute STS sessions).</li>
+                <li>Built a React dashboard with a live pipeline view (<code>@xyflow/react</code>) and Monaco Editor for reviewing patch diffs.</li>
               </ul>
               <div class="project-footer">
                 <div class="pill-row">
-                  <span class="pill pill-sm">FastAPI</span>
-                  <span class="pill pill-sm">React</span>
+                  <span class="pill pill-sm">LangGraph</span>
+                  <span class="pill pill-sm">Gemini</span>
                   <span class="pill pill-sm">Qdrant</span>
-                  <span class="pill pill-sm">PostgreSQL</span>
-                  <span class="pill pill-sm">Docker</span>
+                  <span class="pill pill-sm">Temporal</span>
+                  <span class="pill pill-sm">E2B</span>
+                  <span class="pill pill-sm">React</span>
                 </div>
                 <div class="project-links">
                   <a class="btn btn-ghost btn-sm" href="https://github.com/shivam9473/shadowfix-ai" target="_blank" rel="noopener">GitHub ↗</a>
@@ -250,25 +258,38 @@
             </article>
 
             <article class="project-card">
-              <p class="project-tag">02 · SDET / Automation</p>
-              <h3>Test Sauce Demo</h3>
-              <p class="project-tagline">Selenium + RestAssured suite for Sauce Demo &amp; JSONPlaceholder</p>
+              <p class="project-tag">02 · MERN / LLM</p>
+              <h3>AI-Powered Job Application Assistant</h3>
+              <p class="project-tagline">MERN app that matches resumes to job descriptions and generates tailored cover letters</p>
               <ul class="project-points">
-                <li>UI regression on <a href="https://www.saucedemo.com/" target="_blank" rel="noopener">Sauce Demo</a> — login, cart, checkout with Selenium 4, TestNG, and Page Object Model.</li>
-                <li>API smoke tests with RestAssured against JSONPlaceholder (users GET/POST).</li>
-                <li>Manual QA artefacts — test plan, cases, traceability matrix, and sample Jira defects under <code>docs/</code>.</li>
-                <li>GitHub Actions CI: headless Chrome UI job + API job, Allure reports and failure screenshots.</li>
+                <li>Built a MERN application that matches resumes to job descriptions, highlights skill gaps, and writes tailored cover letters.</li>
+                <li>Added role-specific interview questions with AI feedback on answers, plus application tracking APIs.</li>
               </ul>
               <div class="project-footer">
                 <div class="pill-row">
-                  <span class="pill pill-sm">Java</span>
-                  <span class="pill pill-sm">Selenium</span>
-                  <span class="pill pill-sm">TestNG</span>
-                  <span class="pill pill-sm">RestAssured</span>
-                  <span class="pill pill-sm">GitHub Actions</span>
+                  <span class="pill pill-sm">MongoDB</span>
+                  <span class="pill pill-sm">Express.js</span>
+                  <span class="pill pill-sm">React.js</span>
+                  <span class="pill pill-sm">Node.js</span>
+                  <span class="pill pill-sm">LLM APIs</span>
                 </div>
-                <div class="project-links">
-                  <a class="btn btn-ghost btn-sm" href="https://github.com/shivam9473/test-saucedemo" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <p class="project-tag">03 · Full Stack / Real-Time</p>
+              <h3>HealthSync: Full-Stack Healthcare Platform</h3>
+              <p class="project-tagline">Role-based healthcare platform with real-time chat, video consultation, and file sharing</p>
+              <ul class="project-points">
+                <li>Built appointment booking and doctor availability workflows with role-based access for admins and patients.</li>
+                <li>Integrated real-time chat, video consultation, and medical file sharing.</li>
+              </ul>
+              <div class="project-footer">
+                <div class="pill-row">
+                  <span class="pill pill-sm">React.js</span>
+                  <span class="pill pill-sm">Node.js</span>
+                  <span class="pill pill-sm">Express.js</span>
+                  <span class="pill pill-sm">MongoDB</span>
                 </div>
               </div>
             </article>
@@ -293,13 +314,30 @@
               <div class="timeline-dot"></div>
               <div>
                 <div class="timeline-head">
-                  <h3>QA Automation Intern — Toba Tech Solution</h3>
-                  <span class="timeline-date">May 2026 – Present</span>
+                  <h3>Full Stack Developer — Affworld Technologies Private Limited</h3>
+                  <span class="timeline-date">Jan 2026 – Dec 2026</span>
                 </div>
                 <ul class="project-points">
-                  <li>Perform <strong>manual &amp; automated QA</strong> — Selenium WebDriver UI flows, REST API testing with <strong>Postman</strong>, regression suites, and defect tracking in <strong>Jira</strong>.</li>
-                  <li>Design positive, negative, and edge test cases and leverage GenAI tools for test data generation and XPath/locator strategies.</li>
-                  <li>Occasionally support <strong>full-stack development</strong> when needed — React, Node.js, TypeScript, and Express.js features and API fixes.</li>
+                  <li>Worked on <strong>QuestX</strong>, a rewards and trading-card collection platform where users earn points through games, surveys, and shopping.</li>
+                  <li>Built and integrated UI and APIs for quests, points wallet, and rewards flows, improving page load and API response times by <strong>~30%</strong>.</li>
+                  <li>Developed and maintained web application features with <strong>React.js, Node.js, and Express.js</strong>, delivering end-to-end from UI to database updates.</li>
+                  <li>Built and consumed REST APIs with validation, authentication, and structured error handling; tested APIs with <strong>Postman</strong> and tracked sprints in <strong>Jira</strong>.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-head">
+                  <h3>Full Stack Developer Intern — Affworld Technologies Private Limited</h3>
+                  <span class="timeline-date">Sep 2025 – Dec 2025</span>
+                </div>
+                <ul class="project-points">
+                  <li>Worked on <strong>Foundrly</strong>, an AI co-founder platform for small businesses, across UI and APIs.</li>
+                  <li>Used <strong>Firecrawl</strong> to extract website content for business analysis, cutting manual data collection by <strong>~70%</strong>.</li>
+                  <li>Used <strong>Claude Code, Cursor, and Codex</strong> for development and debugging, reducing feature turnaround time by <strong>~30%</strong>.</li>
+                  <li>Tested features and fixed bugs, reducing recurring issues by <strong>~25%</strong>.</li>
                 </ul>
               </div>
             </article>
